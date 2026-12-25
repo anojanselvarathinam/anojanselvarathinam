@@ -7,7 +7,7 @@
 
 <img src="./section-projects.svg" width="100%" alt="Team projects, with the part I built">
 
-<a href="https://github.com/anojanselvarathinam/Aran-Backend"><img src="./project-aran.svg" width="100%" alt="Aran: home service booking and disaster help in one app. My part: login, provider checks, booking, payments and SOS texts. Built with ASP.NET Core, PostgreSQL, Angular and Flutter."></a>
+<a href="https://github.com/anojanselvarathinam/Aran-Backend"><img src="./project-aran.svg" width="100%" alt="Aran: home service booking and disaster help in one app. My part: provider approval, booking, payments and SOS texts. Built with ASP.NET Core, PostgreSQL, Angular and Flutter."></a>
 
 <a href="https://github.com/anojanselvarathinam/Aran-Backend"><img src="./btn-api.svg" width="33.33%" alt="Aran API code"></a><a href="https://github.com/anojanselvarathinam/Aran-Angular-Frontend"><img src="./btn-admin.svg" width="33.33%" alt="Aran admin panel code"></a><a href="https://github.com/dakshana2005-droid/Aran-Flutter_Frontend"><img src="./btn-mobile.svg" width="33.33%" alt="Aran mobile app code"></a>
 
@@ -20,7 +20,7 @@
 
 I'm a software engineer and an IT undergraduate at SLIIT, open to work. Most of my work is on the backend, in C# and ASP.NET Core, and I also build with Angular and Flutter.
 
-- **Aran**: home service booking and disaster help in one app. My part: login, provider checks, booking, payments and SOS texts. [API](https://github.com/anojanselvarathinam/Aran-Backend), [admin panel](https://github.com/anojanselvarathinam/Aran-Angular-Frontend), [mobile app](https://github.com/dakshana2005-droid/Aran-Flutter_Frontend)
+- **Aran**: home service booking and disaster help in one app. My part: provider approval, booking, payments and SOS texts. [API](https://github.com/anojanselvarathinam/Aran-Backend), [admin panel](https://github.com/anojanselvarathinam/Aran-Angular-Frontend), [mobile app](https://github.com/dakshana2005-droid/Aran-Flutter_Frontend)
 - **[RideLink](https://github.com/anojanselvarathinam/RideLink-Backend)**: ride-hailing backend made of four Spring Boot services. My part: the account service.
 - **[Smart Recruitment](https://github.com/anojanselvarathinam/SmartRecruitmentPlatform)**: matches job seekers to jobs by skills, experience and location. My part: authentication.
 
